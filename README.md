@@ -26,6 +26,8 @@
 
 <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="40"/>
 
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="40"/>
+
 </p>
 
 ---
@@ -51,16 +53,6 @@
 </div>
 
 ###
-
-</p>
-
----
-
-## Banco de Dados:
-
-<p align="left">
-
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="40"/>
 
 </p>
 
