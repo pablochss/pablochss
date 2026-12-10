@@ -1,14 +1,30 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=000000&reversal=false"/>
 
-## 💻 Técnico em Desenvolvimento de Sistemas - SENAI Nami Jafet
+## Técnico em Desenvolvimento de Sistemas - SENAI Nami Jafet
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=700&color=FFFFFF&width=700&lines=Pablo+Augusto+Teixeira+das+Chagas;Desenvolvedor+de+Sistemas;Back-End+Developer;Java+%7C+PHP+%7C+Node.js+%7C+Python)](https://git.io/typing-svg)
 
 ---
 
+<div data-importer="stats" align="center">
+  <img src="https://raw.githubusercontent.com/pablochss/pablochss/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
+  <img src="https://raw.githubusercontent.com/pablochss/pablochss/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+</div>
+
+###
+
+<div data-importer="socials" align="center">
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="65" height="40" alt="linkedin logo"  />
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="65" height="40" alt="gmail logo"  />
+</div>
+
+###
+
+---
+
 # Minhas ferramentas:
 
-## 💻 Linguagens Utiizadas:
+## Linguagens Utiizadas:
 
 <p align="left">
 
@@ -29,8 +45,6 @@
 <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="40"/>
 
 </p>
-
----
 
 ## Tecnologias:
 
@@ -87,7 +101,5 @@
 
 ### SenAI - Assistente Virtual
 Sistema desenvolvido como projeto de conclusão de curso, utilizando aplicação web e integração com inteligência artificial.
-
-
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=120&section=footer"/>
