@@ -21,7 +21,7 @@
 
 # Minhas ferramentas:
 
-## Linguagens Utiizadas:
+## Linguagens Utilizadas:
 
 <p align="left">
 
